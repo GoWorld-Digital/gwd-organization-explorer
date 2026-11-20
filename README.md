@@ -1,5 +1,11 @@
 # GWD — AI-Native Organization Explorer
 
+> **GWD GENESIS ALIGNMENT — 20 NOV 2026**  
+> This is an independent visual experience and simulator, not the GWD Ops Core, not a live agent control plane and not a source of institutional authority. Some existing scenes, simulations and roadmap descriptions reflect an earlier fixed organizational model. The current GWD Genesis identity is organized around **Governance, Ventures and Cortex**. Preserve useful visual assets and simulations, but mark historical/fixed structures as illustrative or legacy until updated. Clearly distinguish **APPROVED / OBSERVED / PROPOSED / SIMULATED** content; do not imply that simulated agents, departments, financial results or Ventures are operational or approved.
+
+---
+
+
 > **Explore the architecture of an AI-Native organization.**
 >
 > A cinematic, interactive and evidence-aware experience for exploring GWD's proposed organizational model, its capability ecosystem and illustrative business scenarios.
